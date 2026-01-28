@@ -1,0 +1,18 @@
+# Whisper2 - Dependências Python
+# Sistema de transcrição de vídeos com OpenAI Whisper
+
+# Core - Transcrição com Whisper
+faster-whisper>=1.0.0
+
+# PyTorch com suporte CUDA (necessário para GPU)
+# Instale a versão apropriada para seu CUDA:
+# Para CUDA 11.8:
+# torch>=2.0.0
+# Para CUDA 12.1:
+# torch>=2.1.0
+#
+# Comando de instalação recomendado:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+
+# Nota: ffmpeg é uma dependência de SISTEMA (não Python)
+# Instale via: sudo apt-get install ffmpeg
